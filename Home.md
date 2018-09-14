@@ -5,4 +5,11 @@ Hardware/software configuration:
 * Cavium Thunder X2 T99, 112 cores, 128 GB RAM (the tests where launched in single-thread mode)
 * gcc 7.2.0, Linux ubuntu 4.11.3.15.cavium-dirty, FFTW 3.7.2rc2
 
-![](https://yadi.sk/i/4gsGl4pJtGW_Gw)
+
+![](https://github.com/aur-ml/fftw3/blob/aur_ml_specific/doc/benchfft_results/01_double-precision_real_1d_transforms_powers_of_2.png)
+
+![](https://github.com/aur-ml/fftw3/blob/aur_ml_specific/doc/benchfft_results/02_double-precision_real_1d_transforms_non-powers_of_2.png)
+
+![](https://github.com/aur-ml/fftw3/blob/aur_ml_specific/doc/benchfft_results/03_double-precision_real_2d_transforms_powers_of_2.png)
+
+![](https://github.com/aur-ml/fftw3/blob/aur_ml_specific/doc/benchfft_results/04_double-precision_real_2d_transforms_non-powers_of_2.png)
