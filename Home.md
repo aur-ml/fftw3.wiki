@@ -2,7 +2,7 @@ Below are charts, illustrating the measured speed of the FFTW library in two ver
 The benchmarks were performed by the benchFFT framework (www.fftw.org/benchfft).
 
 Hardware/software configuration:
-* Cavium Thunder X2 T99, 112 cores, 128 GB RAM (the tests where launched in single-thread mode)
+* Cavium Thunder X2, 128 GB RAM (the tests where launched in single-thread mode)
 * gcc 7.2.0, Linux ubuntu 4.11.3.15.cavium-dirty, FFTW 3.7.2rc2
 
 
