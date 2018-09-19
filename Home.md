@@ -1,3 +1,6 @@
+This repository is a fork of the FFTW repo and contains optimizations for a specific ARM platform: Cavium Thunder X2.
+It is supposed that the changes may also improve performance for other ARM platforms with support of the CNTVCT_EL0 cycle counter.
+
 Below are charts, illustrating the measured speed of the FFTW library in two versions - before and after optimization, for 1d and 2d transforms of different sizes in the "in-place" mode.
 The benchmarks were performed by the benchFFT framework (www.fftw.org/benchfft).
 
