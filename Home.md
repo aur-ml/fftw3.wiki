@@ -3,3 +3,4 @@ It is supposed that the changes in this fork may also improve performance for ot
 
 Performance comparison tests:
 
+[BenchFFT tests](https://github.com/aur-ml/fftw3/wiki/BenchFFT-performance-comparison-tests)
